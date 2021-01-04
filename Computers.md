@@ -48,8 +48,6 @@ get-service -name wuauserv -ComputerName $computer
 ### Get Command and Examples
 `Get-Command | where { $_.parameters.keys -contains "ComputerName"}`  _- commands used for remote computers_
 
-* e.g. get-hotfix - great for finding out missing patches see -examples
-
 `Get-Eventlog system -computer server01,server02 -newest 10`  
 `Get-Service | export-csv | out-file services.csv`  
 `Get-Process | convertto-html | out-file test.html`  
@@ -57,4 +55,4 @@ get-service -name wuauserv -ComputerName $computer
 `Get-Process | stop-process -whatif`  
 
 ### Hotfixes
-`Get-Hotfix | select installedon, installedby, hotfixid, description | sort description | convertto-html test.html`
+`Get-Hotfix | select installedon, installedby, hotfixid, description | sort description | convertto-html test.

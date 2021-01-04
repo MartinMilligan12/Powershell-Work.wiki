@@ -21,7 +21,7 @@
 `Remove-Item C:\tobedeleted –Recurse`
  
 8. Restart the current computer:  
-`(Get-WmiObject -Class Win32_OperatingSystem -ComputerName .).Win32Shutdown(2)`
+`(Get-WmiObject -Class Win32_OperatingSystem -ComputerName .).Win32Shutdown(2)`  
 (a more popular alternate > `shutdown /r /f /t 0`
  
 ## Collecting information

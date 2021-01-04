@@ -1,4 +1,4 @@
-# Welcome to the Powershell for Work wiki!
+# Powershell for Work
 
 ## Some simple Powershell commands for quick use in a working environment
 

@@ -1,5 +1,3 @@
-# Top 25 Powershell Commands
-
 1. Navigate the Windows Registry like the file system:
 `cd hkcu:`
 
@@ -8,13 +6,13 @@
 
  3. Find the five processes using the most memory:
 
-ps | sort –p ws | select –last 5
+`ps | sort –p ws | select –last 5`
  4. Cycle a service (stop, and then restart it) like DHCP:
 
 Restart-Service DHCP
  5. List all items within a folder:
 
-Get-ChildItem – Force
+`Get-ChildItem – Force`
  6. Recurse over a series of directories or folders:
 
 Get-ChildItem –Force c:\directory –Recurse

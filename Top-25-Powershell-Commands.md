@@ -1,18 +1,18 @@
 1. Navigate the Windows Registry like the file system:
 
-> `cd hkcu:`
+ `cd hkcu:`
 
- 2. Search recursively for a certain string within files:
+2. Search recursively for a certain string within files:
 
-> `dir –r | select string "searchforthis"`
+ `dir –r | select string "searchforthis"`
 
- 3. Find the five processes using the most memory:
+3. Find the five processes using the most memory:
 
-> `ps | sort –p ws | select –last 5`
+ `ps | sort –p ws | select –last 5`
 
- 4. Cycle a service (stop, and then restart it) like DHCP:
+4. Cycle a service (stop, and then restart it) like DHCP:
 
-> Restart-Service DHCP
+ `Restart-Service DHCP`
 
  5. List all items within a folder:
 

@@ -1,9 +1,9 @@
 ### Find Computers
-`get-adcomputer -filter * -searchbase "dc=domain,dc=local"  -properties * | select name, operatingsystem, lastlogondate, operatingsystemversion | export-csv computers.csv`  
+`Get-ADComputer -filter * -searchbase "dc=domain,dc=local"  -properties * | select name, operatingsystem, lastlogondate, operatingsystemversion | export-csv computers.csv`  
 
-`get-adcomputer -filter * -searchbase "ou=domain controllers,dc=domain,dc=local"` 
+`Get-ADComputer -filter * -searchbase "ou=domain controllers,dc=domain,dc=local"` 
  
-`get-adcomputer -filter * -searchbase "ou=domain controllersdc=domain,dc=local" | select-object -expand name | select-string -pattern  server%`
+`Get-ADComputer -filter * -searchbase "ou=domain controllersdc=domain,dc=local" | select-object -expand name | select-string -pattern  server%`
  
 ### List Properties of Computer
 `Get-ADComputer server% -Properties operatingSystemVersion, operatingSystem`
@@ -50,11 +50,11 @@ get-service -name wuauserv -ComputerName $computer
 
 * e.g. get-hotfix - great for finding out missing patches see -examples
 
-`get-eventlog system -computer server01,server02 -newest 10`  
-`get-service | export-csv | out-file services.csv`  
-`get-process | convertto-html | out-file test.html`  
-`get-service | export-clixml lab.xml`  
-`get-process | stop-process -whatif`  
+`Get-Eventlog system -computer server01,server02 -newest 10`  
+`Get-Service | export-csv | out-file services.csv`  
+`Get-Process | convertto-html | out-file test.html`  
+`Get-Service | export-clixml lab.xml`  
+`Get-Process | stop-process -whatif`  
 
 ### Hotfixes
-`get-hotfix | select installedon, installedby, hotfixid, description | sort description | convertto-html test.html`
+`Get-Hotfix | select installedon, installedby, hotfixid, description | sort description | convertto-html test.html`

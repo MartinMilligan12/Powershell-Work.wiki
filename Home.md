@@ -1,5 +1,5 @@
-# Welcome to the PowershellWork wiki!
+# Welcome to the Powershell for Work wiki!
 
-## This is a test Wiki
+## Some simple Powershell commands for quick use in a working environment
 
 

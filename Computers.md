@@ -26,7 +26,7 @@ ForEach ($computer in $computers)
 * HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\WindowsFirewall\DomainProfiles
 
 ### Restart Single Service
-`restart-service -inputobject $(Get-Service -computer adc004bbbabzgbr -Name "Windows Update")`
+`restart-service -inputobject $(Get-Service -computer server01 -Name "Windows Update")`
 
 ### List computers along with running service
 <pre>
